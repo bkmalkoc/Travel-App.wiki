@@ -1,4 +1,8 @@
-Welcome to the Travel-App wiki!
+## Welcome to the Travel-App wiki!
+
+Online Travel Search and Booking Android application
+
+Responsive with RESTFul and SOAP backend services
 
 ![](http://i.imgur.com/X1lGivQ.png)
 
